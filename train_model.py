@@ -5,7 +5,7 @@ import joblib
 
 # Load dataset
 data = pd.read_csv(
-    "sms+spam+collection/SMSSpamCollection",
+    "data/sms+spam+collection/SMSSpamCollection",
     sep="\t",
     names=["label", "message"]
 )
